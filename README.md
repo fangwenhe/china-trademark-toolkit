@@ -173,6 +173,25 @@ Usually **yes**, and it is worth doing whenever you have even one day of earlier
 
 If you are unsure whether your home filing counts as the "first" one (e.g. you filed a U.S. intent-to-use application but have not yet used the mark, or you have a provisional application in another IP right), send your agent the home filing receipt and they will confirm before instructing CNIPA. A free **6-month / 3-month deadline calculator** lives in the [China IP tools site](https://huaqingip.com/china-ip-tools/priority-claim-calculator.html).
 
+**18. Should I file my logo in black and white or in colour? (And can I change the colour later?)**
+
+This is one of the most consequential choices in a China filing, because CNIPA treats the two as different kinds of right:
+
+- **Black-and-white (no colour designated).** You file a black-and-white reproduction, which means **no colour is claimed**. CNIPA's own published answer is explicit: *"若申请时提交的商标图样为黑白的，后期使用可改变颜色"* — if the specimen filed is black and white, you **may change the colour when using the mark later**, and the registration is not confined to one colour. This is the broader, more flexible right and is what most brand owners should file.
+- **Colour (colour designated by default).** If you file a colour reproduction, **colour is deemed designated** and, in CNIPA's words, *"后期使用不可改变颜色"* — you **cannot change the colour** afterwards. The registration is tied to the colour scheme as filed, which makes it weaker against a confusingly similar mark used in different colours.
+
+The legal basis is **Art. 13 of the Regulations for the Implementation of the Trademark Law**: a colour-combination mark must be filed with a coloured reproduction plus a written statement, and a mark with **no colour designated** is filed as a **black-and-white** reproduction.
+
+Practical guidance for foreign applicants and their counsel:
+
+1. **Default to black and white** for the word/device logo, so you can re-colour it for packaging, campaigns and platform storefronts without losing protection. It also avoids a mismatch when your actual use colour drifts from the filed version.
+2. **File a separate colour version only when colour is commercially essential** — e.g. colour is the brand's signature, the shape/word is weak and only the colour scheme distinguishes it, or you specifically need a **colour-combination mark** (色彩组合商标), which is a distinct category requiring a coloured specimen and a written statement.
+3. **Black and white is not a magic shield.** It does not create separate rights in every colour, and in enforcement the court still weighs your **actual use**, the degree of similarity and likelihood of confusion. It also will not rescue a mark whose distinctiveness depends on colour.
+4. **"Change the colour" is the only tolerated variation.** Keeping the mark's essential identity is still required — you may not alter the wording, the device structure or the proportions beyond immaterial differences, or you risk the registration being attacked for non-use of the registered form.
+5. **Madrid designations follow the same logic.** China examines the reproduction you send through WIPO; if your international registration is in colour, the China protection follows that colour. If you want colour flexibility, the international reproduction should be black and white.
+
+The same choice interacts with your **Chinese-language version** of the mark: file the Latin and Chinese marks, both in black and white, then add colour versions only where needed. This is a document-preparation decision, not a fee decision — the official fee is **CNY 270 per class either way**, so the cost of getting it wrong is a second filing plus 6–9 months, not a bigger cheque today.
+
 ## 🤝 Need hands-on help from a CNIPA-recorded Chinese agency?
 
 This toolkit is maintained by **Huaqing Innovation (Huaqing IP / 华青创新)**, a trademark agency recorded with CNIPA. We help foreign applicants and overseas law firms with China national filings, Madrid China-phase responses, refusal review, opposition/invalidation, renewal, Chinese-name strategy, and platform IP enforcement (Tmall / Douyin / Pinduoduo / 1688).

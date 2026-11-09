@@ -15,7 +15,9 @@ Use this to collect everything before the agent files. Missing/mismatched docume
 ## B. The mark
 
 - [ ] Mark specimen (high-resolution JPG/PNG)
-- [ ] Black-and-white (broad protection) **or** specified colors (protection limited to those colors)
+- [ ] Decide **black-and-white vs colour**, and record it in the instruction letter:
+  - black-and-white = **no colour claimed**, colour may be changed later (broadest scope — the default choice)
+  - colour = **colour deemed designated**, colour **cannot** be changed later (use only when colour is the brand's signature or you need a colour-combination mark, which also requires a written statement)
 - [ ] For combined word+device marks: decide whether to also file the word mark separately (recommended)
 - [ ] Decide on a **Chinese-language version** of the mark (transliteration/translation) and file it
 - [ ] List of classes and the **standard Chinese goods/services items** per class (first 10 included)

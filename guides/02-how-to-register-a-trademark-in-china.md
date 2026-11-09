@@ -40,6 +40,20 @@ A smooth case typically takes **about 6–9 months** end to end.
 
 > The applicant's Chinese and foreign **name and address must match character-for-character** across documents — mismatches are a top cause of correction notices.
 
+### 4.1 Black-and-white vs colour: decide before you file
+
+CNIPA recognises two different kinds of right depending on the reproduction you submit (**Regulations for the Implementation of the Trademark Law, Art. 13**):
+
+| What you file | Colour claim | Can you change colour later? | Practical effect |
+|---|---|---|---|
+| **Black-and-white reproduction** | None (不指定颜色) | **Yes** — CNIPA: *"若申请时提交的商标图样为黑白的，后期使用可改变颜色"* | Broadest, most flexible scope; one registration usable in any colour |
+| **Colour reproduction** | Colour deemed designated (指定颜色) | **No** — CNIPA: *"若申请时提交彩色图样，默认指定颜色，后期使用不可改变颜色"* | Protection tied to the filed colour scheme; weaker against same mark in other colours |
+| **Colour-combination mark** (色彩组合商标) | Claimed as such | No | Separate category; requires coloured reproduction **plus** a written statement |
+
+Recommendation: file the **black-and-white** version of both the Latin and the Chinese marks as your baseline, then add a colour version only where colour is commercially essential (or where you need a colour-combination mark). Black-and-white does not create rights in every colour as separate marks, and enforcement still turns on actual use and likelihood of confusion — but it does buy you the freedom to re-colour packaging and storefronts without a second filing.
+
+One caution: **only colour may vary.** Wording, device structure and proportions must stay within the registered mark's essential identity, or the registration becomes vulnerable in a non-use attack.
+
 ## 5. Classification tips (where foreign filers go wrong)
 
 - Use **CNIPA standard items**; USPTO/EUIPO-style descriptions are frequently challenged.

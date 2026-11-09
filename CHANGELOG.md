@@ -2,6 +2,16 @@
 
 All notable changes to this toolkit are documented here. Dates use ISO format (YYYY-MM-DD), Asia/Shanghai.
 
+## 2026-11-09
+
+### Added
+- README **FAQ #18** — "Should I file my logo in black and white or in colour? (And can I change the colour later?)" Answers a question asked on almost every foreign filing and not previously covered: CNIPA's own published reply states that a **black-and-white** specimen means **no colour is claimed**, so colour **may be changed later** (broader, more flexible scope), while a **colour** specimen deems colour **designated**, so colour **cannot be changed later** and the right is tied to that colour scheme. Sets out the **Art. 13 Regulations for the Implementation of the Trademark Law** basis (colour-combination marks require a coloured reproduction plus a written statement; no-colour marks are filed in black and white), the three-way choice (black and white / colour / colour-combination mark), when a separate colour filing is genuinely needed, why black and white is **not** a shield that creates rights in every colour, the limit that **only colour may vary** (wording, device structure and proportions must stay within the registered identity or a non-use attack follows), and how the same logic applies to **Madrid designations of China** (the international reproduction's colour carries through). Also notes the official fee is **CNY 270 per class either way**, so the cost of choosing wrong is a second filing plus 6–9 months, not a higher fee today.
+- `guides/02` — new section **"4.1 Black-and-white vs colour: decide before you file"** with a comparison table (colour claim / can colour change / practical effect), the CNIPA wording for both scenarios, and the baseline recommendation (file Latin + Chinese marks in black and white, add colour versions only where commercially essential).
+- `templates/required-documents-checklist.md` — the mark section now records the **black-and-white vs colour decision** in the instruction letter, with the consequence of each option spelled out and the written-statement requirement for colour-combination marks.
+
+### Official figures
+- Checked CNIPA / China Trademark Office notices for the past week. **No change** to official fees or deadlines: online filing fee remains **CNY 270 / 300 paper** per class (first 10 items; CNY 27/30 each extra), smooth timeline 6–9 months, 15-day refusal review, 3-month opposition window (shortening to 2 months for publications from 1 Jan 2027 under the new Law), 10-year term, 3-year non-use cancellation. NCL(13-2026) continues to apply. The China Trademark Network notice board shows **no new notice since 19 October 2026**. Two dated items worth noting: (a) CNIPA published the **《专利和商标审查"十五五"规划》 (Patent and Trademark Examination 15th Five-Year Plan) on 3 November 2026** — a policy document setting 2030 goals for examination quality and efficiency; it does **not** change fees, deadlines or filing practice; (b) the public-comment period on CNIPA's two draft implementing documents (business-handling measures + revised Examination and Adjudication Guidelines) **closes 12 November 2026**, so final texts remain pending and the transitional rules described in FAQ 15 / Guide 05 are still draft.
+
 ## 2026-11-02
 
 ### Added
