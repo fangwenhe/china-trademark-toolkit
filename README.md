@@ -3,9 +3,9 @@
 **A free, open-source toolkit to register, search, classify and protect a trademark in mainland China (CNIPA / 国家知识产权局). Built for foreign brand owners, cross-border sellers (Amazon, Etsy, TikTok Shop, Tmall Global) and overseas IP lawyers who need a reliable China correspondent.** Search fees, the 45 Nice classes in Chinese, the full filing timeline, required documents, refusal/opposition response and a browser-based risk self-check — all in one place.
 
 [![License: MIT (code) / CC BY 4.0 (content)](https://img.shields.io/badge/license-MIT%20%2F%20CC%20BY%204.0-blue)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING)
-[![Docs: English](https://img.shields.io/badge/docs-English-red.svg)](#-frequently-asked-questions)
-[![Domain: China IP / CNIPA](https://img.shields.io/badge/domain-China%20IP%20%2F%20CNIPA-orange.svg)](#-china-trademarks-at-a-glance)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Docs: English](https://img.shields.io/badge/docs-English-red.svg)](#frequently-asked-questions-faq)
+[![Domain: China IP / CNIPA](https://img.shields.io/badge/domain-China%20IP%20%2F%20CNIPA-orange.svg)](#china-trademarks-at-a-glance)
 
 > **China is a first-to-file jurisdiction.** Whoever files a trademark first usually owns it — regardless of who used the brand first. Many foreign brands only discover this after their name has already been registered by someone else (**trademark squatting / 抢注**). This repository helps you understand the rules, prepare the paperwork correctly, and know exactly when you must instruct a CNIPA-recorded Chinese trademark agent.
 
@@ -13,17 +13,17 @@
 
 ## 📑 Table of contents
 
-- [Why this exists (read first)](#-why-this-exists-read-this-first)
-- [What's inside](#-whats-inside)
-- [China trademarks at a glance](#-china-trademarks-at-a-glance)
-- [When you MUST instruct a Chinese agent](#-when-you-must-instruct-a-chinese-agent)
-- [Quick start](#-quick-start)
-- [Frequently asked questions (FAQ)](#-frequently-asked-questions-faq)
-- [Need hands-on help from a recorded Chinese agency](#-need-hands-on-help-from-a-cnipa-recorded-chinese-agency)
-- [Official references](#-official-references)
-- [Disclaimer](#-disclaimer)
-- [License & citation](#-license--citation)
-- [Changelog](#-changelog)
+- [Why this exists (read first)](#why-this-exists-read-this-first)
+- [What's inside](#whats-inside)
+- [China trademarks at a glance](#china-trademarks-at-a-glance)
+- [When you MUST instruct a Chinese agent](#when-you-must-instruct-a-chinese-agent)
+- [Quick start](#quick-start)
+- [Frequently asked questions (FAQ)](#frequently-asked-questions-faq)
+- [Need hands-on help from a recorded Chinese agency](#need-hands-on-help-from-a-cnipa-recorded-chinese-agency)
+- [Official references](#official-references)
+- [Disclaimer](#disclaimer)
+- [License & citation](#license--citation)
+- [Changelog](#changelog)
 
 ---
 
