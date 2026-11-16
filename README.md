@@ -192,6 +192,20 @@ Practical guidance for foreign applicants and their counsel:
 
 The same choice interacts with your **Chinese-language version** of the mark: file the Latin and Chinese marks, both in black and white, then add colour versions only where needed. This is a document-preparation decision, not a fee decision — the official fee is **CNY 270 per class either way**, so the cost of getting it wrong is a second filing plus 6–9 months, not a bigger cheque today.
 
+**19. What documents does a foreign company or individual need to file a Chinese trademark — and does the business license need notarization or an apostille?**
+
+A foreign applicant does not need a Chinese subsidiary to *own* the mark, but the file must be complete before the recorded Chinese agent submits it. The core set:
+
+- **Identity document.** Company: a clear scan of the business registration certificate / certificate of incorporation / company-register extract. Individual: passport copy (or national ID).
+- **Name and address in both languages.** The applicant's full legal name and address in the original language plus one fixed, standard Chinese translation; the Chinese form must be identical, character for character, on the application, the POA and every attachment.
+- **Power of Attorney (POA / 商标代理委托书)** to the CNIPA-recorded Chinese agent, stating the applicant's **nationality** and the scope of authorization (filing, office-action / refusal review, opposition, renewal, etc.), signed by the individual or sealed/signed by an authorized officer of the entity. A POA limited to "filing" may not cover a later refusal review or opposition.
+- **Mark specimen and class list.** High-resolution specimen; decide black-and-white vs colour (FAQ 18); list the classes with **CNIPA-standard Chinese goods/services items** (the first 10 items are included in the official fee).
+- **Authentication of the foreign certificate — situation-dependent.** Whether the registration extract must be authenticated depends on the applicant's country and current reciprocity practice: (a) **notarization + consular legalization** through the Chinese embassy/consulate; (b) an **apostille** for countries party to the Hague Apostille Convention, which replaces consular legalization; or (c) in some situations a clean copy plus certified translation is accepted without notarization. Hong Kong, Macao and Taiwan documents follow local notarization plus the designated mainland transmission channel.
+- **Certified Chinese translation**, with the translator's seal where expected; goods/services must be translated into CNIPA standard items, not literal free translation.
+- **Priority document** only if claiming Paris Convention priority (FAQ 17): the certified copy of the home filing, due within 3 months of the China filing.
+
+Even where notarization is waived, a sealed Chinese translation and name/address consistency are still required. Authentication routes and reciprocity arrangements can change, so the agent confirms the exact route against the applicant's country before documents are collected. Full checklists: [required-documents checklist](templates/required-documents-checklist.md) and [POA / notarization notes](templates/power-of-attorney-and-notarization-notes.md).
+
 ## 🤝 Need hands-on help from a CNIPA-recorded Chinese agency?
 
 This toolkit is maintained by **Huaqing Innovation (Huaqing IP / 华青创新)**, a trademark agency recorded with CNIPA. We help foreign applicants and overseas law firms with China national filings, Madrid China-phase responses, refusal review, opposition/invalidation, renewal, Chinese-name strategy, and platform IP enforcement (Tmall / Douyin / Pinduoduo / 1688).

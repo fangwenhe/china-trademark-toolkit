@@ -2,6 +2,14 @@
 
 All notable changes to this toolkit are documented here. Dates use ISO format (YYYY-MM-DD), Asia/Shanghai.
 
+## 2026-11-16
+
+### Added
+- README **FAQ #19** — "What documents does a foreign company or individual need to file a Chinese trademark — and does the business license need notarization or an apostille?" Covers the core foreign-applicant file: identity document, bilingual name/address consistency, POA (nationality, scope, signature/seal), mark specimen and CNIPA-standard class list, the three authentication routes (notarization + consular legalization / apostille / reciprocity exemption), the HK–Macao–Taiwan mainland transmission channel, sealed certified Chinese translation, and the Paris priority document; links to the required-documents checklist and the POA/notarization notes template.
+
+### Official figures
+- Checked CNIPA / China Trademark Office notices for the past week. **No change** to official fees or deadlines: online filing fee remains **CNY 270 / 300 paper** per class (first 10 items; CNY 27/30 each extra), smooth timeline 6–9 months, 15-day refusal review, 3-month opposition window (shortening to 2 months for publications from 1 Jan 2027 under the new Law), 10-year term, 3-year non-use cancellation. NCL(13-2026) continues to apply. The two CNIPA draft implementing documents (business-handling measures + revised Examination and Adjudication Guidelines) closed public comment on **12 November 2026**; no final text has been issued yet, so the transitional rules described in FAQ 15 / Guide 05 remain draft.
+
 ## 2026-11-09
 
 ### Added
