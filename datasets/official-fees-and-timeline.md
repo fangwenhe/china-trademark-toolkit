@@ -14,7 +14,9 @@
 | Refusal review (驳回复审) | **CNY 675 / CNY 750** | Request within **15 days** of refusal |
 | Invalidation (无效宣告) | **CNY 675 / CNY 750** | Post-registration dispute |
 | Non-use cancellation (撤三) | **CNY 450 / CNY 500** | After 3 consecutive years of non-use |
-| Recordal of change / assignment / license | Per-recordal fee | Name/address change, transfer, license recordal |
+| Assignment / transfer (per class) | **CNY 450 / CNY 500** | Joint assignor–assignee application; identical/similar marks bundled; right passes on CNIPA publication |
+| License recordal (per class) | **CNY 135 / CNY 150** | One licensee per filing; a new licensee or renewed contract refiles and refrees |
+| Name/address change recordal | **CNY 0 online / CNY 150 paper** | Per recordal; e-filing free |
 
 > Fees confirmed against CNIPA's published schedule and 2026 Q&A replies (online vs paper). **New 2026 Trademark Law (effective 1 Jan 2027):** opposition window 3 → 2 months. A draft five-year post-registration "statement of use" was **not adopted** in the final Law; instead CNIPA may revoke 3-year-unused/generic marks ex officio (Art. 57) and online use counts as genuine use (Art. 2). See [`guides/04-china-trademark-law-2026-amendment.md`](../guides/04-china-trademark-law-2026-amendment.md).
 

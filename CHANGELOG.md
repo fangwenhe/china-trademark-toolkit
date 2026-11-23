@@ -2,6 +2,15 @@
 
 All notable changes to this toolkit are documented here. Dates use ISO format (YYYY-MM-DD), Asia/Shanghai.
 
+## 2026-11-23
+
+### Added
+- README **FAQ #20** — "I bought back (or want to sell) a Chinese trademark — how does the assignment work, and does a license have to be recorded?" Covers the joint assignor–assignee filing and written agreement; the mandatory bundling of identical/similar marks (plus Madrid designations extending to China, concluded pending applications, and all classes of a one-mark-multi-class registration); transmission routes (inheritance / merger / restructuring / court judgment); rights passing on CNIPA publication; recordal effect against bona fide third parties; assignment fee CNY 450 online / 500 paper per class; the foreign-assignee mainland document recipient; license recordal mechanics (CNY 135 online / 150 paper per class, one licensee per filing, renewed contract or new licensee refiles and refrees); and due diligence before buying back a squatted mark. Links to the assignment & license recordal checker and the licence recordal checker on the tools site.
+- `datasets/official-fees-and-timeline.md` — split the vague change/assignment/license row into explicit per-class fees: assignment 450/500, license recordal 135/150, change recordal 0 online / 150 paper.
+
+### Official figures
+- Checked CNIPA / China Trademark Office notices for the past week. **No change** to official fees or deadlines: online filing fee remains **CNY 270 / 300 paper** per class (first 10 items; CNY 27/30 each extra), smooth timeline 6–9 months, 15-day refusal review, 3-month opposition window (shortening to 2 months for publications from 1 Jan 2027 under the new Law), 10-year term, 3-year non-use cancellation. The sbj.cnipa.gov.cn notice board shows **no new notice since 19 October 2026**. The two CNIPA draft implementing documents (business-handling measures + revised Examination and Adjudication Guidelines) closed public comment on **12 November 2026**; **no final text has been issued yet**, so the transitional rules described in FAQ 15 / Guide 05 remain draft. Nice: NCL(13-2026) continues to apply to filings on/after 1 Jan 2026; NCL(13-2027) enters force internationally on 1 Jan 2027 — watch for CNIPA's late-December notice adapting the Chinese Similar Goods and Services Classification Table.
+
 ## 2026-11-16
 
 ### Added
