@@ -28,7 +28,7 @@
 |---|---|---|
 | File online | Day 0 | Application submitted by the recorded Chinese agent |
 | Acceptance notice (受理) | ~2–4 weeks (up to ~1 month) | Application number issued — **not** a registration |
-| Formality examination | Weeks 1–6 | Corrections (补正) if documents/items are defective |
+| Formality examination | Weeks 1–6 | Corrections (补正) if documents/items are defective — **must be returned within 30 days of receipt** (Regulations Art. 18); late or non-compliant correction = application **not accepted**, filing date lost |
 | Substantive examination | ~4–7 months | Distinctiveness + prior-right check; refusal may issue |
 | Preliminary approval & publication | After examination passes | **3-month opposition window** begins |
 | Registration certificate | After publication clears | 10-year term from registration date |

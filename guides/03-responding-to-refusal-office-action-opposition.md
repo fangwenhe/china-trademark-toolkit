@@ -6,13 +6,23 @@ This guide maps the CNIPA decisions a foreign applicant may meet after filing, t
 
 | Event | What it means | Deadline to act | Typical review time |
 |---|---|---|---|
-| **Correction / formality notice (补正)** | Fix documents/items | Short fixed period stated in the notice | — |
+| **Correction / formality notice (补正)** | Fix documents/items | **30 days from receipt** (Regulations Art. 18); late or non-compliant = application not accepted, filing date lost | — |
 | **Refusal / partial refusal (驳回)** | CNIPA rejects all/part of the application | Apply for **review of adjudication (驳回复审) within 15 days** | ~9 months (+3 extension possible) |
 | **Preliminary publication** | Passed examination; open to challenge | Opposable for **3 months** | — |
 | **Opposition (异议)** | A third party challenges during publication | Respond within the stated period | ~12 months (+6 possible) |
 | **Invalidation (无效宣告)** | Attack an already-registered mark | No fixed short bar; evidence-based | ~9–12 months |
 | **Non-use cancellation (撤三)** | Cancel a mark not used for **3 consecutive years** | Registrant must prove use | ~9 months |
 | **Madrid provisional refusal** | China-phase refusal of an international registration | Respond in Chinese via a Chinese agent by the stated deadline | As above |
+
+### 1.1 The 补正 notice is a 30-day hard stop
+
+A 补正 is procedural, not a refusal, and it has no review route — you comply or the application is lost.
+
+- **30 days from receipt of the notice** (Regulations for the Implementation of the Trademark Law, Art. 18). No extension, no second round.
+- **Correcting within the period retains the filing date.** That date is the asset: it defeats later conflicting filings, anchors any Paris priority and starts your opposition position.
+- **Late, or corrected in a way other than specified, means CNIPA does not accept the application (不予受理)** — a written notice, a dead file, and a fresh filing date if you want to try again. The correction period is excluded from the examination time limits (Art. 11), so a corrected case is not legally "late", but it does add weeks in practice.
+- **Reply strictly to the wording in the notice**, through the recorded agent and the online system; keep the submission receipt. Do not re-file "to be safe" — that forfeits the retained date.
+- **Madrid designations are handled differently:** irregularities arrive as a WIPO 不规范通知, replied to through CNIPA's online function (opened 16 December 2025), not through the national 补正 procedure.
 
 ## 2. Refusal review (驳回复审) — when to fight vs re-file
 
