@@ -16,6 +16,7 @@
 - [Why this exists (read first)](#why-this-exists-read-this-first)
 - [What's inside](#whats-inside)
 - [China trademarks at a glance](#china-trademarks-at-a-glance)
+- [China trademark search: free checks and limits](#china-trademark-search-free-checks-and-limits)
 - [When you MUST instruct a Chinese agent](#when-you-must-instruct-a-chinese-agent)
 - [Quick start](#quick-start)
 - [Frequently asked questions (FAQ)](#frequently-asked-questions-faq)
@@ -58,6 +59,22 @@
 | Non-use cancellation | A registration becomes vulnerable to a "cancel for non-use" after **3 consecutive years** without use |
 | Foreign filer | **Must use a CNIPA-recorded Chinese agent** if no local residence/establishment |
 | International route | Madrid Protocol designating China (a Chinese agent is still required for the China-phase response) |
+
+## 🔎 China trademark search: free checks and limits
+
+Before you spend money on a filing, run three free checks. None of them is a formal clearance opinion, but together they catch the mistakes that cost the most.
+
+| Check | Where | What it tells you |
+|---|---|---|
+| Identical / similar marks already filed in China | CNIPA's official **商标查询** (trademark search) on [sbj.cnipa.gov.cn](https://sbj.cnipa.gov.cn/) | Whether the same or a confusingly similar mark is already applied for or registered in the class you want. The interface is Chinese-only and class-based; recent filings can take time to appear. |
+| International registrations designating China | [WIPO Madrid Monitor](https://www3.wipo.int/madrid/monitor/en/) | Whether a Madrid registration already covers China — useful before you file nationally or add a later designation. |
+| Your own exposure score | [Risk self-check](tools/trademark-risk-self-check.html) in this repo | A quick structured read on squatting risk, class coverage and name mismatch (English vs 中文). |
+
+**What a free search will not tell you.** A clean result is not a clearance. The database does not show unregistered prior use, copyright or design rights, bad-faith filings that are not yet published, or how an examiner will weigh similarity in meaning, appearance and pronunciation between an English mark and a Chinese one. Similarity in China is assessed as a whole — a different spelling can still be confusing if the Chinese name or pronunciation is close.
+
+**Check the Chinese side, not just the Latin one.** File and search the **中文 name** and the **pinyin / transliteration** variants you actually use on packaging, marketplaces and social media. A mark that is clear in English is routinely blocked by a similar Chinese-character mark in the same class, and the reverse is equally common.
+
+**Check the classes that carry your revenue.** Identical marks can coexist in unrelated classes, so a clean result in class 25 says nothing about class 35 (retail/store services), 9 (software and apps), 3/5 (cosmetics and supplements) or 30/32 (food and beverages). List every class you sell in now and plan to sell in within three years, then search each one.
 
 ## 🧑‍💼 When you MUST instruct a Chinese agent
 

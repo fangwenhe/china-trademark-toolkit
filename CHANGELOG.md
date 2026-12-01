@@ -2,6 +2,18 @@
 
 All notable changes to this toolkit are documented here. Dates use ISO format (YYYY-MM-DD), Asia/Shanghai.
 
+## 2026-12-01
+
+### Added
+- README section **"China trademark search: free checks and limits"** — targets the high-intent query cluster around *china trademark search / CNIPA search / trademark check China*, which the repo previously addressed only in passing. Sets out the three free checks (CNIPA 商标查询 on sbj.cnipa.gov.cn, WIPO Madrid Monitor for international registrations designating China, and the repo's risk self-check), then states plainly what a free search cannot establish: unregistered prior use, copyright/design rights, unpublished bad-faith filings, and how an examiner weighs similarity of meaning, appearance and pronunciation. Adds the two checks foreign applicants most often skip — the **中文 name plus pinyin/transliteration variants**, and the **classes that carry revenue** (35 retail, 9 software, 3/5 cosmetics and supplements, 30/32 food), since identical marks can coexist in unrelated classes. Table of contents updated.
+
+### Changed
+- Repository **description** rewritten to lead with the terms buyers actually search (`China trademark registration`, `CNIPA`, `45 Nice classes`, `fees`, `search`) instead of a generic "open-source toolkit" opening.
+- Repository **topics** extended from 15 to 19: added `nice-classification`, `trademark-fees`, `china-trademark-search`, `wipo-madrid`.
+
+### Official figures
+- No fee, deadline or classification change is asserted in this entry; the fee and timeline figures remain those verified on 2026-11-30 (online filing CNY 270 per class, 6–9 month smooth timeline, 15-day refusal review, 3-month opposition window shortening to 2 months for publications from 1 Jan 2027, 10-year term, 3-year non-use cancellation). Search-portal behaviour described here is procedural, not a fee statement.
+
 ## 2026-11-30
 
 ### Added
